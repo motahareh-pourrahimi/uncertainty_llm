@@ -1,0 +1,38 @@
+# Core ML / DL
+torch>=2.1
+transformers>=4.45
+accelerate>=0.25
+
+# Mechanistic interpretability
+transformer-lens>=2.0.0
+
+# Data & stats
+datasets>=2.18
+numpy>=1.24
+scipy>=1.11
+
+# Plotting
+matplotlib>=3.8
+
+# Quality-of-life
+tqdm>=4.66
+
+# Core ML / DL
+torch>=2.1
+transformers>=4.45,<5.0
+accelerate>=0.25
+
+# Mechanistic interpretability (stable)
+transformer-lens==2.16.1
+
+# Data & stats
+datasets>=2.18
+numpy>=1.24,<2.0
+scipy>=1.11
+scikit-learn>=1.3
+
+# Plotting
+matplotlib>=3.8
+
+# Quality-of-life
+tqdm>=4.66
